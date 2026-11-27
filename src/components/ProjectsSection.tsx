@@ -118,6 +118,25 @@ export const ProjectsSection: React.FC = () => {
       githubUrl: 'https://github.com/anaskhan28ak',
       liveUrl: 'https://khanmedico.vercel.app/',
     },
+     {
+      id: 'taleem-hub',
+      title: 'Taleem Hub',
+      subtitle: 'Stduent and teaching Management & AI Coaching System',
+      category: 'Own Project',
+      filterCategory: 'Own Projects',
+      icon: Activity,
+      lightIconBg: true,
+      description:
+        'Developed a responsive coaching website based on a comprehensive management system. Implemented multi-role authentication for Teacher, Student, Parents, and Admin Panel, alongside specialized AI features.',
+      highlights: [
+        'Engineered multi-role authentication: Teacher, Student, Parents, and Admin Panel.',
+        'Integrated AI Attendence.',
+        'Created clean layouts and responsive components for medical management workflows.',
+      ],
+      tags: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL', 'AI Healthcare', 'Multi-role Auth'],
+      githubUrl: 'https://github.com/anaskhan28ak',
+      liveUrl: 'https://taleemhub-sandy.vercel.app/',
+    },
     {
       id: 'aura-watches',
       title: 'Aura Watches',
