@@ -116,6 +116,63 @@ export const ProjectsSection: React.FC = () => {
       ],
       tags: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL', 'AI Healthcare', 'Multi-role Auth'],
       githubUrl: 'https://github.com/anaskhan28ak',
+      liveUrl: 'https://khanmedico.vercel.app/',
+    },
+    {
+      id: 'aura-watches',
+      title: 'Aura Watches',
+      subtitle: 'Dynamic E-Commerce Website',
+      category: 'E-Project Exam',
+      filterCategory: 'Exam Projects',
+      icon: ShoppingBag,
+      iconSrc: resolveProjectIcon(['aura-watches', 'aurawatches']),
+      description:
+        'Developed a dynamic e-commerce website for luxury watches using HTML5, CSS3, JavaScript, Bootstrap, and jQuery. Implemented responsive layouts, interactive frontend components, and product-focused pages with a user-friendly shopping experience.',
+      highlights: [
+        'Developed dynamic e-commerce product catalogs and cart interaction.',
+        'Implemented responsive layouts and interactive frontend components.',
+        'Designed product-focused pages with a user-friendly shopping experience.',
+      ],
+      tags: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'jQuery', 'E-Commerce'],
+      githubUrl: 'https://github.com/anaskhan28ak',
+      liveUrl: 'https://anaskhan28ak.github.io/Aura-Watches/',
+    },
+    {
+      id: 'beacon-publishers',
+      title: 'Beacon Publishers',
+      subtitle: 'Responsive Publisher Website',
+      category: 'Client Project',
+      filterCategory: 'Client Projects',
+      icon: BookOpen,
+      iconSrc: resolveProjectIcon(['beacon-publishers', 'beaconpublisher', 'beaconpublishers']),
+      description:
+        'Developed a responsive publisher website for a commercial client using HTML5, CSS3, JavaScript, and Bootstrap. Created clean layouts and interactive web components with a dedicated focus on usability, readability, and responsive design.',
+      highlights: [
+        'Client-commissioned responsive publisher website built to client specifications.',
+        'Created clean editorial layouts and interactive web components.',
+        'Focused on high usability, fluid typography, and mobile-first responsiveness.',
+      ],
+      tags: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'Client Project'],
+      githubUrl: 'https://github.com/anaskhan28ak',
+      liveUrl: 'https://anaskhan28ak.github.io/Beacon-Publishers/',
+    },
+     {
+      id: 'elegance-salon',
+      title: 'Elegance Salon',
+      subtitle: 'AI-Enhanced Salon Web Application',
+      category: 'E-Project Exam',
+      filterCategory: 'Exam Projects',
+      icon: Scissors,
+      iconSrc: resolveProjectIcon(['elegance-salon', 'elegancesalon']),
+      description:
+        'Developed a comprehensive salon web application using HTML5, CSS3, JavaScript, PHP, and MySQL. Implemented interactive service selection features and integrated an innovative AI-powered image-generation feature that provides personalized visual previews based on user photos.',
+      highlights: [
+        'Integrated AI-powered image generation for personalized hairstyle and beard visual previews.',
+        'Implemented service selection features for hairstyles, haircuts, hair colors, and beard styles.',
+        'Engineered full-stack data flow with PHP backend and MySQL relational database.',
+      ],
+      tags: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL', 'AI Generation'],
+      githubUrl: 'https://github.com/anaskhan28ak',
       liveUrl: 'https://github.com/anaskhan28ak',
     },
     {
@@ -175,63 +232,8 @@ export const ProjectsSection: React.FC = () => {
       githubUrl: 'https://github.com/anaskhan28ak',
       liveUrl: 'https://github.com/anaskhan28ak',
     },
-    {
-      id: 'elegance-salon',
-      title: 'Elegance Salon',
-      subtitle: 'AI-Enhanced Salon Web Application',
-      category: 'E-Project Exam',
-      filterCategory: 'Exam Projects',
-      icon: Scissors,
-      iconSrc: resolveProjectIcon(['elegance-salon', 'elegancesalon']),
-      description:
-        'Developed a comprehensive salon web application using HTML5, CSS3, JavaScript, PHP, and MySQL. Implemented interactive service selection features and integrated an innovative AI-powered image-generation feature that provides personalized visual previews based on user photos.',
-      highlights: [
-        'Integrated AI-powered image generation for personalized hairstyle and beard visual previews.',
-        'Implemented service selection features for hairstyles, haircuts, hair colors, and beard styles.',
-        'Engineered full-stack data flow with PHP backend and MySQL relational database.',
-      ],
-      tags: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL', 'AI Generation'],
-      githubUrl: 'https://github.com/anaskhan28ak',
-      liveUrl: 'https://github.com/anaskhan28ak',
-    },
-    {
-      id: 'aura-watches',
-      title: 'Aura Watches',
-      subtitle: 'Dynamic E-Commerce Website',
-      category: 'E-Project Exam',
-      filterCategory: 'Exam Projects',
-      icon: ShoppingBag,
-      iconSrc: resolveProjectIcon(['aura-watches', 'aurawatches']),
-      description:
-        'Developed a dynamic e-commerce website for luxury watches using HTML5, CSS3, JavaScript, Bootstrap, and jQuery. Implemented responsive layouts, interactive frontend components, and product-focused pages with a user-friendly shopping experience.',
-      highlights: [
-        'Developed dynamic e-commerce product catalogs and cart interaction.',
-        'Implemented responsive layouts and interactive frontend components.',
-        'Designed product-focused pages with a user-friendly shopping experience.',
-      ],
-      tags: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'jQuery', 'E-Commerce'],
-      githubUrl: 'https://github.com/anaskhan28ak',
-      liveUrl: 'https://anaskhan28ak.github.io/Aura-Watches/',
-    },
-    {
-      id: 'beacon-publishers',
-      title: 'Beacon Publishers',
-      subtitle: 'Responsive Publisher Website',
-      category: 'Client Project',
-      filterCategory: 'Client Projects',
-      icon: BookOpen,
-      iconSrc: resolveProjectIcon(['beacon-publishers', 'beaconpublisher', 'beaconpublishers']),
-      description:
-        'Developed a responsive publisher website for a commercial client using HTML5, CSS3, JavaScript, and Bootstrap. Created clean layouts and interactive web components with a dedicated focus on usability, readability, and responsive design.',
-      highlights: [
-        'Client-commissioned responsive publisher website built to client specifications.',
-        'Created clean editorial layouts and interactive web components.',
-        'Focused on high usability, fluid typography, and mobile-first responsiveness.',
-      ],
-      tags: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap', 'Client Project'],
-      githubUrl: 'https://github.com/anaskhan28ak',
-      liveUrl: 'https://anaskhan28ak.github.io/Beacon-Publishers/',
-    },
+   
+    
   ];
 
   const filteredProjects = selectedCategory === 'All'
