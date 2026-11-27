@@ -122,8 +122,8 @@ export const ProjectsSection: React.FC = () => {
       id: 'taleem-hub',
       title: 'Taleem Hub',
       subtitle: 'Stduent and teaching Management & AI Coaching System',
-      category: 'Own Project',
-      filterCategory: 'Own Projects',
+      category: 'Own Product',
+      filterCategory: 'Own Product',
       icon: Activity,
       lightIconBg: true,
       description:
