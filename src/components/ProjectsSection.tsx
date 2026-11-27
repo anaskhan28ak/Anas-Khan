@@ -95,7 +95,7 @@ export const ProjectsSection: React.FC = () => {
       ],
       tags: ['React', 'JavaScript', 'AI Assistant (E.V)', 'Productivity', 'Habit Tracker', 'CSS3'],
       githubUrl: 'https://github.com/anaskhan28ak',
-      liveUrl: 'https://github.com/anaskhan28ak',
+      liveUrl: 'https://mindora-navy.vercel.app/',
     },
     {
       id: 'khan-medico',
