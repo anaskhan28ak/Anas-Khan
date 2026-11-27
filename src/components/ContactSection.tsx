@@ -17,6 +17,7 @@ import {
   MessageSquare,
   X
 } from 'lucide-react';
+import { ParallaxShowcase, ScrollWipeReveal, SlideReveal } from './MotionPrimitives';
 
 // Official WhatsApp Brand SVG Icon
 const WhatsAppIcon = ({ className = "w-5 h-5" }: { className?: string }) => (
@@ -212,8 +213,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onCopyNotice }) 
       {/* Main Container */}
       <div className="relative w-full max-w-[1672px] mx-auto flex flex-col items-center justify-center z-10 px-2 sm:px-4 md:px-6 py-6 sm:py-10">
         
-        {/* Visual Graphic Container with Pixel-Perfect Aspect Ratio and Interactive Overlays */}
-        <div className="relative w-full aspect-[1672/941] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_25px_80px_rgba(0,0,0,0.85)] border border-white/10 bg-[#0a0f0d]">
+        {/* Visual Graphic Container with Parallax Depth & Scroll Curtain Wipe */}
+        <ParallaxShowcase className="w-full">
+          <ScrollWipeReveal direction="right" duration={0.95} className="w-full">
+            <div className="relative w-full aspect-[1672/941] rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_25px_80px_rgba(0,0,0,0.85)] border border-white/10 bg-[#0a0f0d]">
           
           {/* Exact Reference Artwork */}
           <img
@@ -557,22 +560,26 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onCopyNotice }) 
           />
 
         </div>
+          </ScrollWipeReveal>
+        </ParallaxShowcase>
 
         {/* Mobile / Tablet Screen Responsive Form & Contacts (Visible on < lg screens) */}
         <div className="flex lg:hidden flex-col w-full max-w-2xl gap-6 mt-8 pt-6 border-t border-white/10">
           
-          <div className="text-center">
-            <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest">
-              LET&apos;S CONNECT
-            </span>
-            <h3 className="text-3xl sm:text-4xl font-black text-[#42e896] uppercase mt-1">
-              GET IN TOUCH
-            </h3>
-            <p className="text-xs sm:text-sm text-neutral-300 mt-2 max-w-lg mx-auto">
-              I&apos;m always open to discussing new opportunities, collaborations, or just a friendly chat.
-              Feel free to reach out using the details or the form.
-            </p>
-          </div>
+          <SlideReveal direction="up" distance={24}>
+            <div className="text-center">
+              <span className="text-xs font-mono text-neutral-400 uppercase tracking-widest">
+                LET&apos;S CONNECT
+              </span>
+              <h3 className="text-3xl sm:text-4xl font-black text-[#42e896] uppercase mt-1">
+                GET IN TOUCH
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-300 mt-2 max-w-lg mx-auto">
+                I&apos;m always open to discussing new opportunities, collaborations, or just a friendly chat.
+                Feel free to reach out using the details or the form.
+              </p>
+            </div>
+          </SlideReveal>
 
           {/* Mobile Contact Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -640,52 +647,54 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onCopyNotice }) 
           </div>
 
           {/* Mobile Contact Form */}
-          <div className="rounded-2xl border border-white/10 bg-[#0c120f] p-5">
-            <h4 className="text-xs uppercase font-mono tracking-widest text-[#42e896] mb-4">
-              SEND ME A MESSAGE
-            </h4>
-            <form onSubmit={handleSubmit} className="space-y-3.5">
-              <input
-                type="text"
-                required
-                value={formData.name}
-                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                placeholder="Your Name *"
-                className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none"
-              />
-              <input
-                type="email"
-                required
-                value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                placeholder="Your Email *"
-                className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none"
-              />
-              <input
-                type="text"
-                value={formData.subject}
-                onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                placeholder="Subject"
-                className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none"
-              />
-              <textarea
-                required
-                value={formData.message}
-                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                placeholder="Your Message..."
-                rows={3}
-                className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none resize-none"
-              />
-              <button
-                type="submit"
-                disabled={isSubmitting}
-                className="w-full py-3 rounded-xl bg-gradient-to-r from-[#42e896] to-[#36c980] text-black font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-95 transition-all shadow-lg active:scale-95"
-              >
-                {isSubmitted ? <Check className="w-3.5 h-3.5 text-black" /> : <Send className="w-3.5 h-3.5" />}
-                <span>{isSubmitting ? 'Sending...' : isSubmitted ? 'Sent!' : 'Send Message'}</span>
-              </button>
-            </form>
-          </div>
+          <SlideReveal direction="up" distance={30} delay={0.1}>
+            <div className="rounded-2xl border border-white/10 bg-[#0c120f] p-5">
+              <h4 className="text-xs uppercase font-mono tracking-widest text-[#42e896] mb-4">
+                SEND ME A MESSAGE
+              </h4>
+              <form onSubmit={handleSubmit} className="space-y-3.5">
+                <input
+                  type="text"
+                  required
+                  value={formData.name}
+                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                  placeholder="Your Name *"
+                  className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none"
+                />
+                <input
+                  type="email"
+                  required
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  placeholder="Your Email *"
+                  className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none"
+                />
+                <input
+                  type="text"
+                  value={formData.subject}
+                  onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
+                  placeholder="Subject"
+                  className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none"
+                />
+                <textarea
+                  required
+                  value={formData.message}
+                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                  placeholder="Your Message..."
+                  rows={3}
+                  className="w-full text-xs sm:text-sm text-neutral-100 bg-white/5 px-3.5 py-2.5 rounded-xl border border-white/10 focus:border-[#42e896] focus:outline-none resize-none"
+                />
+                <button
+                  type="submit"
+                  disabled={isSubmitting}
+                  className="w-full py-3 rounded-xl bg-gradient-to-r from-[#42e896] to-[#36c980] text-black font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-95 transition-all shadow-lg active:scale-95"
+                >
+                  {isSubmitted ? <Check className="w-3.5 h-3.5 text-black" /> : <Send className="w-3.5 h-3.5" />}
+                  <span>{isSubmitting ? 'Sending...' : isSubmitted ? 'Sent!' : 'Send Message'}</span>
+                </button>
+              </form>
+            </div>
+          </SlideReveal>
 
         </div>
 
