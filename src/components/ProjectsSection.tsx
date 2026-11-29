@@ -192,7 +192,7 @@ export const ProjectsSection: React.FC = () => {
       ],
       tags: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL', 'AI Generation'],
       githubUrl: 'https://github.com/anaskhan28ak',
-      liveUrl: 'https://github.com/anaskhan28ak',
+      liveUrl: 'https://elegance-salon-livid.vercel.app/frontend/pages/welcome.php',
     },
     {
       id: 'career-ai',
